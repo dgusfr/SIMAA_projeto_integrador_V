@@ -1,0 +1,32 @@
+# Arduino
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+
+# Build folders
+build/
+dist/
+out/
+tmp/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets and local config
+.env
+*.secret
+config.h
+secrets.h
+credentials.h
+
+# Logs
+*.log
